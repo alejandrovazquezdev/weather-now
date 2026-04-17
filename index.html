@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Now</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1 class="app-title">🌤️ Weather Now</h1>
+    <p class="app-subtitle">Consulta el clima de cualquier ciudad del mundo</p>
+
+    <div class="search-box">
+      <input
+        type="text"
+        id="city-input"
+        placeholder="Escribe una ciudad, ej: Ciudad de México"
+        autocomplete="off"
+      >
+      <button id="search-btn">Buscar</button>
+    </div>
+
+    <div id="loading" class="state-msg loading hidden">
+      <div class="spinner"></div>
+      <p>Consultando el clima…</p>
+    </div>
+
+    <div id="error" class="state-msg error hidden">
+      <p id="error-text"></p>
+    </div>
+
+    <section id="result" class="weather-card hidden">
+      <div class="weather-header">
+        <h2 id="city-name"></h2>
+        <span id="country" class="country-badge"></span>
+      </div>
+
+      <div class="weather-icon" id="weather-icon"></div>
+      <p class="weather-description" id="weather-description"></p>
+
+      <div class="temp-main" id="temperature"></div>
+
+      <div class="weather-details">
+        <div class="detail-item">
+          <span class="detail-label">💧 Humedad</span>
+          <span class="detail-value" id="humidity"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">💨 Viento</span>
+          <span class="detail-value" id="wind-speed"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">🧭 Dirección</span>
+          <span class="detail-value" id="wind-direction"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">🕐 Medición</span>
+          <span class="detail-value" id="measurement-time"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">🌐 Zona horaria</span>
+          <span class="detail-value" id="timezone"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
