@@ -1,3 +1,14 @@
+/*
+ * Weather Now — Estilos principales.
+ *
+ * Secciones:
+ *   1. Reset y base
+ *   2. Búsqueda (input + botón)
+ *   3. Estados visuales (loading, error)
+ *   4. Tarjeta del clima (glassmorphism, grid de detalles)
+ *   5. Responsive (≤ 480px)
+ */
+
 *,
 *::before,
 *::after {
@@ -31,6 +42,17 @@ body {
   font-weight: 700;
   margin-bottom: 4px;
   text-align: center;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+
+.title-icon {
+  width: 36px;
+  height: 36px;
+  color: #a78bfa;
+  flex-shrink: 0;
 }
 
 .app-subtitle {
@@ -79,6 +101,15 @@ body {
   cursor: pointer;
   transition: background 0.25s, transform 0.15s;
   white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
 }
 
 #search-btn:hover {
@@ -168,10 +199,17 @@ body {
 }
 
 .weather-icon {
-  font-size: 4rem;
   text-align: center;
   margin: 8px 0 4px;
   line-height: 1.2;
+  display: flex;
+  justify-content: center;
+}
+
+.weather-svg {
+  width: 72px;
+  height: 72px;
+  color: #a78bfa;
 }
 
 .weather-description {
@@ -212,6 +250,16 @@ body {
 .detail-label {
   font-size: 0.8rem;
   color: #9090b0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.detail-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: #a78bfa;
 }
 
 .detail-value {
